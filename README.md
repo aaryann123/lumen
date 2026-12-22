@@ -1,11 +1,11 @@
 # Lumen
 
-A minimal clock widget for your Android lock screen and home screen: one quiet line, "3:44 · saturday".
+A minimal clock widget for your Android lock screen and home screen: a small glass pill, "3:44  Sat 22".
 Everything is drawn on the phone; Lumen has no network permission.
 
 ## What it does
 
-- **One line.** The time and the day in Montserrat Regular, nothing else.
+- **One small pill.** The time and the date on see-through glass, nothing else.
 - **Right the moment you look.** It redraws on the minute with a non-waking alarm, so it never wakes the phone.
 - **Readable on any wallpaper.** White text over a soft dark cloud: the same text thickened and blurred, which
   hugs the words where a rectangle read as a grey box.
@@ -37,15 +37,14 @@ Lock screen: long-press it, **Edit**, **Widgets**, **Lumen Clock**. Home screen:
 
 ```
 app/src/main/java/app/lumen/
-  ClockWidget.kt   the word clock and its minute alarm
-  Slot.kt          sizing art to a widget slot, the white ink and its dark cloud
+  ClockWidget.kt   the glass pill and its minute alarm
   MainActivity.kt  the clock full screen, and how to add the widget
 docs/              ARCHITECTURE.md, BUILDING.md
 ```
 
 ## Contributing
 
-Pull requests are welcome. `npm test` runs the unit tests (the clock line).
+Pull requests are welcome. `npm test` runs the unit tests (the clock text).
 
 ## Credits and licence
 
